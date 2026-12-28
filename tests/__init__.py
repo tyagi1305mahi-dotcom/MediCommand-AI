@@ -1,0 +1,1 @@
+"""MEDICOMMAND AI tests."""
